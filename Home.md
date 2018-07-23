@@ -18,7 +18,7 @@
 并发型模式和线程池模式（暂不实现demo）
 
 ### 结构图
-![设计模式](./Resource/designMode.png)
+![设计模式](https://github.com/detector-m/IOS-DesignMode/blob/master/Resource/designMode.png)
 
 ### 设计模式的六大原则
 **总原则：开闭原则**
